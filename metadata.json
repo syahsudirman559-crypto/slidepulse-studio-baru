@@ -1,0 +1,6 @@
+{
+  "name": "SlidePulse Studio",
+  "description": "Studio kreator mobile-first untuk membuat video slide, sesi live, kolaborasi brand, dan pengelolaan Dompet PJP.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

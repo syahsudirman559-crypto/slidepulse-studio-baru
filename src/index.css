@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #0F1117;
+  --bg-card: #171A23;
+  --bg-elevated: #202431;
+  --accent-primary: #5B8DEF;
+  --accent-primary-hover: #729FF5;
+  --accent-secondary: #38BDF8;
+  --accent-violet: #8B7CF6;
+  --accent-amber: #F5B951;
+  --white: #F3F5FA;
+  --text-soft: #A6AFC4;
+  --border-subtle: #2E3446;
+  --danger: #F87171;
+  --radius: 20px;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #090B0F;
+    color: var(--white);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--accent-secondary);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.subtabs-scroll {
+  scrollbar-width: none;
+}
+.subtabs-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: calc(92px + env(safe-area-inset-bottom));
+}
+.nav-pb-safe {
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.animate-slide-up {
+  animation: slideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes floatUpHeart {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-110px) translateX(-10px) scale(1.15);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-230px) translateX(8px) scale(1.3);
+    opacity: 0;
+  }
+}
+.heart-float {
+  animation: floatUpHeart 2.1s ease-out forwards;
+}
+
+/* Video stage themes (AI Studio graphite-blue-violet edition) */
+.theme-modern {
+  background: linear-gradient(155deg, #1E2542 0%, #15192B 55%, #0F1117 100%);
+  color: #F3F5FA;
+  border-color: #5B8DEF;
+}
+.theme-edukasi {
+  background: #F3F5FA;
+  color: #0F1117;
+  border-color: #38BDF8;
+}
+.theme-darkgold {
+  background: linear-gradient(155deg, #211D16 0%, #13151C 100%);
+  color: #F3F5FA;
+  border-color: #F5B951;
+}
+
+@keyframes slideAnimFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideAnimLeft {
+  from { opacity: 0; transform: translateX(36px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideAnimUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideAnimZoom {
+  0% { opacity: 0.4; transform: scale(0.92); }
+  55% { opacity: 1; transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes slideAnimBounce {
+  0% { opacity: 0; transform: translateY(24px) scale(0.94); }
+  60% { opacity: 1; transform: translateY(-6px) scale(1.02); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes presenterTalkPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+
+.slide-anim-fade {
+  animation: slideAnimFade 0.55s ease-out both;
+}
+.slide-anim-slide-left {
+  animation: slideAnimLeft 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.slide-anim-slide-up {
+  animation: slideAnimUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.slide-anim-zoom {
+  animation: slideAnimZoom 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.slide-anim-bounce {
+  animation: slideAnimBounce 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.presenter-talking {
+  animation: presenterTalkPulse 0.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slide-up,
+  .heart-float,
+  .slide-anim-fade,
+  .slide-anim-slide-left,
+  .slide-anim-slide-up,
+  .slide-anim-zoom,
+  .slide-anim-bounce,
+  .presenter-talking {
+    animation: none;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="spGradA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B8DEF"/>
+      <stop offset="100%" stop-color="#8B7CF6"/>
+    </linearGradient>
+    <linearGradient id="spGradB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#5B8DEF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0F1117"/>
+  <rect x="32" y="32" width="448" height="448" rx="88" fill="#171A23" stroke="url(#spGradA)" stroke-width="18"/>
+  <rect x="118" y="114" width="188" height="188" rx="44" fill="url(#spGradA)"/>
+  <rect x="206" y="206" width="188" height="192" rx="44" fill="url(#spGradB)"/>
+  <path d="M270 250L342 302L270 354V250Z" fill="#0F1117"/>
+</svg>
